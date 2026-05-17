@@ -1,0 +1,49 @@
+Aufgabe 0 - Vorbereitung
+
+
+
+### Definition des Softwareprodukts
+
+Unser Softwareprodukt ist eine **Businessanwendung**, die Spitäler beim Einkauf von medizinischen Geräten und Produkten unterstützt. Die Software hilft dabei, passende Produkte schneller zu finden, Preise zu vergleichen und Einkaufsentscheidungen effizienter zu treffen.
+
+Ein Beispiel: Wenn ein Spital **Fibrinkleber** für einen bestimmten Anwendungsfall benötigt, kann der Bedarf direkt in die Software eingegeben werden. Die Anwendung sucht anschließend im Internet nach passenden Produkten, sammelt relevante Informationen und erstellt eine übersichtliche Produktliste. Diese enthält unter anderem Produktbeschreibungen, Preise, Anbieter und Vergleichsmöglichkeiten.
+
+Ziel der Software ist es, den Einkaufsprozess für Spitäler zu vereinfachen, Zeit zu sparen und Kosten zu senken.
+
+---
+
+### Funktionen der Anwendung
+
+Die Anwendung bietet folgende Funktionen:
+
+* Suche nach medizinischen Produkten und Geräten im Internet
+* Vergleich verschiedener Anbieter und Produkte
+* Anzeige von Preisen und Produktinformationen
+* Erstellung einer übersichtlichen Produktliste
+* Unterstützung bei Einkaufsentscheidungen
+* Einsparung von Zeit und Kosten im Beschaffungsprozess
+* Vereinfachung der Kommunikation zwischen Einkauf und Fachabteilungen
+
+---
+
+### Zielgruppe
+
+Die Zielgruppe der Anwendung sind vor allem **Spitäler und Krankenhäuser**. Insbesondere richtet sich die Software an Einkaufsabteilungen, medizinische Fachabteilungen und Entscheidungsträger, die regelmäßig medizinische Produkte, Geräte oder Verbrauchsmaterialien beschaffen müssen.
+
+---
+
+### Definition des Unternehmens
+
+Das Unternehmen heißt **MEDprocurement** und hat seinen Standort in **Wien**. Es handelt sich um ein junges Softwareunternehmen mit **20 Mitarbeiterinnen und Mitarbeitern**.
+
+MEDprocurement entwickelt digitale Lösungen für den medizinischen Einkauf. Das Ziel des Unternehmens ist es, Spitäler dabei zu unterstützen, ihre Beschaffungsprozesse effizienter, transparenter und kostengünstiger zu gestalten.
+
+---
+
+### Geschäftsmodell
+
+Das Geschäftsmodell basiert auf einem **Abo-Modell**. Spitäler zahlen eine jährliche Gebühr, um die Software nutzen zu können.
+
+Der Preis beträgt **2.500 Euro pro Jahr**. Dafür erhalten die Kunden Zugriff auf die Software, regelmäßige Updates und Unterstützung bei der Nutzung der Anwendung.
+
+Das Abo-Modell eignet sich gut, da Spitäler die Software regelmäßig für ihre Einkaufsprozesse verwenden können und dadurch langfristig von Zeit- und Kosteneinsparungen profitieren.

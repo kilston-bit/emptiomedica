@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-labelledby="title desc">
+  <title id="title">Bildmarke EmptioMedica</title>
+  <desc id="desc">Abstraktes M aus zwei verbundenen Linien mit Vergleichspunkt.</desc>
+  <rect width="140" height="140" rx="28" fill="#0b5f59" />
+  <path
+    d="M34 100V42l36 40 36-40v58"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="70" cy="82" r="9" fill="#f59e0b" />
+  <path
+    d="M46 110h48"
+    fill="none"
+    stroke="#9fd8d2"
+    stroke-width="8"
+    stroke-linecap="round"
+  />
+</svg>

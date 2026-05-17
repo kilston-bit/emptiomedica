@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="EmptioMedica ist eine barrierefreie Businessanwendung für den medizinischen Einkauf in Spitälern."
+    />
+    <title>EmptioMedica | Medizinischer Einkauf für Spitäler</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#inhalt">Direkt zum Inhalt springen</a>
+
+    <header class="site-header">
+      <a class="logo" href="#start" aria-label="EmptioMedica Startseite">
+        <img
+          class="logo-mark"
+          src="Bilder/emptiomedica-bildmarke.svg"
+          alt=""
+          aria-hidden="true"
+        />
+        <span>EmptioMedica</span>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <a href="about.html">About us</a>
+        <a href="#funktionen">Funktionen</a>
+        <a href="#zielgruppe">Zielgruppe</a>
+        <a href="#abo">Abo</a>
+      </nav>
+    </header>
+
+    <main id="inhalt">
+      <section class="hero" id="start" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <p class="eyebrow">Softwareunternehmen aus Wien</p>
+          <h1 id="hero-title">EmptioMedica</h1>
+          <p>
+            Eine einfache Businessanwendung, die Spitäler beim Einkauf von
+            medizinischen Geräten und Produkten unterstützt.
+          </p>
+          <div class="hero-actions" aria-label="Wichtige Aktionen">
+            <a class="button primary" href="#demo">Beispiel ansehen</a>
+            <a class="button secondary" href="#abo">Preis anzeigen</a>
+          </div>
+        </div>
+
+        <section class="product-panel" id="demo" aria-labelledby="demo-title">
+          <div class="panel-top">
+            <div>
+              <p class="panel-label">Produktsuche</p>
+              <h2 id="demo-title">Fibrinkleber</h2>
+            </div>
+            <p class="status" id="search-status" aria-live="polite">3 Treffer</p>
+          </div>
+
+          <form class="search-form" action="#" method="get">
+            <label for="product-search">Medizinisches Produkt suchen</label>
+            <div class="search-row">
+              <input
+                id="product-search"
+                name="produkt"
+                type="search"
+                value="Fibrinkleber"
+                autocomplete="off"
+              />
+              <button type="button" id="search-button">Suchen</button>
+            </div>
+          </form>
+
+          <div class="results" aria-label="Beispielhafte Suchergebnisse">
+            <article class="result-item">
+              <div>
+                <h3>FibrinSeal Pro</h3>
+                <p>Gewebekleber für chirurgische Anwendungen</p>
+              </div>
+              <strong>238 EUR</strong>
+            </article>
+            <article class="result-item">
+              <div>
+                <h3>MediGlue FX</h3>
+                <p>Lieferbar bei zwei geprüften Anbietern</p>
+              </div>
+              <strong>249 EUR</strong>
+            </article>
+            <article class="result-item">
+              <div>
+                <h3>CareBond Fibrin</h3>
+                <p>Produktdaten und Anbieter direkt vergleichbar</p>
+              </div>
+              <strong>231 EUR</strong>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <section class="section" id="funktionen" aria-labelledby="funktionen-title">
+        <div class="section-heading">
+          <p class="eyebrow">Funktionen</p>
+          <h2 id="funktionen-title">Der Einkauf wird übersichtlicher.</h2>
+        </div>
+        <div class="feature-grid">
+          <article>
+            <h3>Produkte finden</h3>
+            <p>Die Anwendung sucht im Internet nach medizinischen Produkten und Geräten.</p>
+          </article>
+          <article>
+            <h3>Anbieter vergleichen</h3>
+            <p>Preise, Anbieter und Produktinformationen werden gesammelt dargestellt.</p>
+          </article>
+          <article>
+            <h3>Entscheidungen unterstützen</h3>
+            <p>Einkauf und Fachabteilungen erhalten eine klare Grundlage für Entscheidungen.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section media-showcase" aria-labelledby="medien-title">
+        
+        <div class="media-grid">
+          <figure class="media-figure">
+            <img
+              src="Bilder/Gemini_Generated_Image_civjtpcivjtpcivj.png"
+              alt="KI-generierte Illustration einer digitalen Einkaufsoberfläche für medizinische Produkte"
+            />
+            <figcaption>Illustration einer digitalen Einkaufsoberfläche</figcaption>
+          </figure>
+          <figure class="media-figure animated-figure">
+            <img
+              src="Animation_VIDEO/undraw_handshake-deal_nwk6.svg"
+              alt="Illustration einer Vereinbarung zwischen Einkauf und Anbieter"
+            />
+            <figcaption>Animierte SVG-Grafik zum Beschaffungsprozess</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="info-band" id="zielgruppe" aria-labelledby="zielgruppe-title">
+        <div>
+          <p class="eyebrow">Zielgruppe</p>
+          <h2 id="zielgruppe-title">Für Spitäler und Krankenhäuser</h2>
+        </div>
+        <p>
+          EmptioMedica richtet sich an Einkaufsabteilungen, medizinische
+          Fachabteilungen und Entscheidungsträger, die regelmäßig medizinische
+          Produkte, Geräte oder Verbrauchsmaterialien beschaffen.
+        </p>
+        <figure class="info-image">
+          <img
+            src="Bilder/Central_Manchester_University_Hospitals,_Manchester_Royal_Eye_Hospital_-_geograph.org.uk_-_4244848.jpg"
+            alt="Außenansicht eines Krankenhausgebäudes"
+          />
+          <figcaption>Beispielbild: Krankenhausumfeld</figcaption>
+        </figure>
+      </section>
+
+      <section class="section pricing" id="abo" aria-labelledby="abo-title">
+        <div class="section-heading">
+          <p class="eyebrow">Geschäftsmodell</p>
+          <h2 id="abo-title">Ein klares Abo-Modell.</h2>
+        </div>
+        <div class="price-box">
+          <p>Jährliche Gebühr</p>
+          <strong>2.500 EUR</strong>
+          <p>
+            Enthält den Zugriff auf die Software, regelmäßige Updates und
+            Unterstützung bei der Nutzung.
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-meta">
+        <span>EmptioMedica GmbH</span>
+        <span>Wien · 7 Mitarbeiterinnen und Mitarbeiter</span>
+      </div>
+      <div class="footer-bar">
+        <span>© EmptioMedica</span>
+        <nav aria-label="Fußnavigation">
+          <a href="kontakt.html">Kontakt</a>
+          <a href="impressum.html">Impressum</a>
+          <a href="datenschutz.html">Datenschutz</a>
+          <a href="lizenz.html">Lizenz</a>
+          <a href="medien-lizenzen.html">Medien</a>
+          <a href="barrierefreiheit.html">Barrierefreiheitserklärung</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
